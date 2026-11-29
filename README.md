@@ -1,8 +1,5 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./public/images/logo-dark.svg">
-    <img src="/public/logo.svg" alt="lufocus" width="300">
-  </picture>
+  <img src="./public/logo.svg" alt="lufocus" width="300" />
 </p>
 
 <p align="center">
