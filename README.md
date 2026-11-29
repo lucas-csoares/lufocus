@@ -1,15 +1,5 @@
 <p align="center">
-  <img src="./public/logo.svg" alt="lufocus" width="300" />
-</p>
-
-<p align="center">
-  <strong>Concentre-se no que realmente importa</strong>
-</p>
-
-<p align="center">
-  <img alt="React" src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black">
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
-  <img alt="Vite" src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white">
+  <img src="./public/logo.svg" alt="lufocus" width="600" />
 </p>
 
 ## Sobre o projeto
