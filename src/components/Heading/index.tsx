@@ -1,4 +1,4 @@
-import styles from './Heading.module.css';
+import styles from './styles.module.css';
 
 type HeadingProps = {
   children: React.ReactNode; /* Tudo que o React aceita como children é do tipo React.ReactNode */

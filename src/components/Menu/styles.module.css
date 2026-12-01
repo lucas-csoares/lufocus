@@ -1,0 +1,29 @@
+.menu {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.6rem;
+    transform: translateX(-3.2rem); /*Mudar caso haja componente pai*/
+    margin-top: -8.0rem; /*Mudar caso haja componente pai*/
+}
+
+.menuLink {
+  display: inline-flex; /* Use inline-flex para que o link se ajuste ao conteúdo */
+  align-items: center;
+  justify-content: center;
+  text-decoration: none; /* Remove o sublinhado do link */
+  background: var(--primary);
+  color: var(--text-over-primary);
+  transition: all 0.1s ease-in-out; /* Adiciona uma transição suave para o efeito de hover */
+  padding: 1.2rem;
+  border-radius: 0.8rem;
+}
+
+.menuLink:hover {
+  filter: brightness(80%);
+}
+
+.menuLink svg {
+  width: 2.4rem;
+  height: 2.4rem;
+}

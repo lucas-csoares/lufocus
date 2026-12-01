@@ -1,0 +1,19 @@
+.logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2.4rem;
+    transform: translateY(-3.2rem); /*Mudar caso haja componente pai*/
+}
+
+.logo img {
+  display: block;
+  width: 500px;
+  max-width: 100%;
+  height: auto;
+  transition: all 0.1s ease-in-out; /* Adiciona uma transição suave para o efeito de hover */
+}
+
+.logo img:hover {
+  filter: brightness(80%);
+}
