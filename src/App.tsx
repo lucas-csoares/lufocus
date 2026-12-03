@@ -2,10 +2,16 @@ import { Container } from './components/Container'
 import { Logo } from './components/Logo'
 import { Menu } from './components/Menu'
 import { CountDown } from './components/CountDown'
+import { Cycles } from './components/Cycles'
+import { DefaultInput } from './components/DefaultInput'
+import { DefaultButton } from './components/DefaultButton'
 
 import './styles/theme.css'
 import './styles/global.css' 
-import { DefaultInput } from './components/DefaultInput'
+import { PlayCircleIcon } from 'lucide-react'
+import { Footer } from './components/Footer'
+
+
 
 
 
@@ -13,6 +19,7 @@ export function App() {
 
   return (
     <>
+      
       <Container>
         <Logo />
       </Container>
@@ -33,6 +40,8 @@ export function App() {
               id='meuInput' 
               type="text" 
               labelText="Task"
+              placeholder="Digite sua tarefa"
+              
             />
           </div>
           
@@ -41,17 +50,22 @@ export function App() {
           </div>
           
           <div  className='formRow'>
-           <p>Ciclos:</p>
-           <p>0 0 0 0 0 0</p>
+           <Cycles />
           </div>
           
           
           <div  className='formRow'>
-           <button>Enviar</button>
+           <DefaultButton icon={<PlayCircleIcon />} color='green'/>
           </div>
 
         </form>
       </Container>
+
+
+      <Container>
+        <Footer />
+      </Container>
+
     </>
   )
 }

@@ -1,9 +1,30 @@
-.container {
-  font-size: clamp(8rem, 25vw, 16rem); /* Ajusta o tamanho da fonte de acordo com a largura da tela */
-
-  font-weight: bold;
+.input {
+  background-color: transparent;
+  border: none;
   text-align: center;
-  line-height: 1.3;
-  transform: translateX(-3.2rem); /*Alterar quando houver componente pai para Logo + Menu*/
+  padding: 0.8rem;
+  border-radius: 0.8rem;
+  color: var(--text-default);
+  outline: none;
+
+  border: 0.2rem solid transparent;
+  border-bottom: 0.2rem solid var(--primary);
+  transition: all 0.1s ease-in-out; /* Define a transição suave para a borda */
 }
 
+.input:focus {
+  border-radius: 0.8rem; /*Define o raio das bordas arredondadas */
+  border: 0.2rem solid var(--primary);
+}
+
+
+.input:placeholder {
+  color: var(--gray-500);
+  font-size: 1.4rem;
+  font-style: italic;
+}
+
+.input:disabled {
+  border-bottom: 0.2rem solid var(--disabled); /*Define uma borda inferior com 0.2rem de largura e a cor var(--disabled) */
+  color: var(--text-muted);
+}
